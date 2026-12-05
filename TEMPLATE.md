@@ -1,10 +1,10 @@
-# New API v1 LLM Gateway (Postgres + Redis): Railway template spec
+# New API LLM Gateway (Postgres + Redis): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **New API v1 LLM Gateway (Postgres + Redis)** (41 chars). "v1" is the release line upstream ships as GitHub "Latest" (`v1.0.0-rc.N` since April 2026); see Open questions. |
+| Name | **New API LLM Gateway (Postgres + Redis)** (41 chars). "v1" is the release line upstream ships as GitHub "Latest" (`v1.0.0-rc.N` since April 2026); see Open questions. |
 | Description | Self-hosted LLM gateway for OpenAI, Claude and Gemini with keys and quotas. (75 chars) |
 | Category | AI/ML |
 | Tags | new-api, llm, ai-gateway, openai-compatible, claude, gemini, api-keys, quotas, one-api |
